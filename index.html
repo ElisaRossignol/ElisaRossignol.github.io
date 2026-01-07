@@ -9,20 +9,34 @@
 </head>
 <body>
 
+    <nav class="navbar">
+        <a href="#competences"><i class="fas fa-tools"></i> Compétences</a>
+        <a href="#experiences"><i class="fas fa-briefcase"></i> Expériences</a>
+        <a href="#formation"><i class="fas fa-graduation-cap"></i> Formation</a>
+        <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+    </nav>
+
     <div class="container">
         <header>
             <h1>Elisa Rossignol</h1>
             <p class="subtitle">Recherche de stage en Informatique</p>
-            <div class="contact-buttons">
-                <a href="mailto:Rossignol.elisa.68@gmail.com" class="btn"><i class="fas fa-envelope"></i> Email</a>
-                <a href="tel:0787790419" class="btn"><i class="fas fa-phone"></i> Appeler</a>
-                <span class="location-tag"><i class="fas fa-map-marker-alt"></i> Horbourg-Wihr, France</span>
+            
+            <div id="contact" class="contact-section">
+                <div class="contact-info-text">
+                    <p><i class="fas fa-envelope"></i> Rossignol.elisa.68@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> 07 87 79 04 19</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Horbourg-Wihr, France</p>
+                </div>
+                <div class="contact-buttons">
+                    <a href="mailto:Rossignol.elisa.68@gmail.com" class="btn"><i class="fas fa-envelope"></i> Email</a>
+                    <a href="tel:0787790419" class="btn"><i class="fas fa-phone"></i> Appeler</a>
+                </div>
             </div>
         </header>
 
         <div class="main-content">
             <aside>
-                <section>
+                <section id="competences">
                     <h3><i class="fas fa-tools"></i> Compétences</h3>
                     <ul class="skills-list">
                         <li><strong>Logiciels :</strong> Word, Excel, Canva</li>
@@ -46,7 +60,7 @@
             </aside>
 
             <main>
-                <section>
+                <section id="experiences">
                     <h3><i class="fas fa-briefcase"></i> Expériences Professionnelles</h3>
                     
                     <div class="card">
@@ -88,7 +102,7 @@
                     </div>
                 </section>
 
-                <section>
+                <section id="formation">
                     <h3><i class="fas fa-graduation-cap"></i> Formation</h3>
                     <div class="card">
                         <div class="card-header">
