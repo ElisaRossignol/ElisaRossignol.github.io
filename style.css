@@ -1,5 +1,4 @@
 :root {
-    /* Nouveau violet plus doux */
     --primary-purple: #8e7dbe;
     --dark-purple: #5e4d8b;
     --light-purple: #dcd6f7;
@@ -11,7 +10,11 @@
 
 * {
     box-sizing: border-box;
-    scroll-behavior: smooth; /* Permet un défilement fluide lors du clic */
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-padding-top: 90px; /* Évite que la barre cache le titre quand on clique */
 }
 
 body {
@@ -21,11 +24,11 @@ body {
     color: var(--text-dark);
     line-height: 1.6;
     margin: 0;
-    padding-top: 70px; /* Espace pour la barre fixe */
-    padding-bottom: 20px;
+    padding-top: 100px; /* Espace pour la barre fixe */
+    padding-bottom: 40px;
 }
 
-/* Barre de navigation sommaire */
+/* Barre de Navigation */
 .navbar {
     position: fixed;
     top: 0;
@@ -35,6 +38,7 @@ body {
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 20px;
     padding: 15px;
     z-index: 1000;
@@ -45,13 +49,17 @@ body {
     color: var(--dark-purple);
     font-weight: 600;
     font-size: 0.9em;
-    transition: color 0.3s;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: all 0.3s;
 }
 
 .navbar a:hover {
+    background: var(--light-purple);
     color: var(--primary-purple);
 }
 
+/* Conteneur Principal */
 .container {
     max-width: 1000px;
     margin: 0 auto;
@@ -74,26 +82,40 @@ h1 {
     font-size: 2.8em;
 }
 
-.contact-info {
-    margin: 15px 0;
+.subtitle {
+    font-size: 1.3em;
+    color: var(--primary-purple);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Section Contact */
+.contact-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.contact-info-text {
     display: flex;
     justify-content: center;
     gap: 20px;
     flex-wrap: wrap;
     color: var(--text-dark);
-    font-weight: 500;
+    font-size: 0.95em;
 }
 
-.contact-info span {
+.contact-info-text p {
+    margin: 0;
     display: flex;
     align-items: center;
-    gap: 5px;
+    gap: 8px;
 }
 
-.subtitle {
-    font-size: 1.3em;
-    color: var(--primary-purple);
-    font-weight: 600;
+.contact-buttons {
+    display: flex;
+    gap: 15px;
 }
 
 .btn {
@@ -106,6 +128,7 @@ h1 {
     text-decoration: none;
     border-radius: 50px;
     transition: all 0.3s ease;
+    font-weight: 500;
 }
 
 .btn:hover {
@@ -113,6 +136,7 @@ h1 {
     transform: translateY(-2px);
 }
 
+/* Mise en page */
 .main-content {
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -123,7 +147,7 @@ h3 {
     color: var(--dark-purple);
     border-bottom: 2px solid var(--light-purple);
     padding-bottom: 5px;
-    margin-top: 30px; /* Espace pour l'ancrage */
+    margin-top: 30px;
 }
 
 .card {
@@ -152,5 +176,6 @@ h3 {
 /* Responsive */
 @media (max-width: 768px) {
     .main-content { grid-template-columns: 1fr; }
-    .navbar { font-size: 0.8em; gap: 10px; padding: 10px; }
+    .navbar { font-size: 0.8em; gap: 5px; padding: 10px; }
+    .contact-info-text { flex-direction: column; gap: 5px; }
 }
